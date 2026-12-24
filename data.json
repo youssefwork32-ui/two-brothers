@@ -1,10 +1,5 @@
 {
  "categories": {
-  "c0": {
-   "name": "الأثاث",
-   "parent": "",
-   "img": ""
-  },
   "c1": {
    "name": "كنب",
    "parent": "c0",
